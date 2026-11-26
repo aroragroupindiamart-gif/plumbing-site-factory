@@ -42,6 +42,13 @@ export interface SiteConfig {
   /** Optional launch date YYYY-MM-DD for automated drip-feeding. Defaults to current date. */
   launchDate?: string;
 
+  /**
+   * Launch mode preset:
+   * - "all" (Script A): Expose all ~337k pages on Day 1 via sitemapindex
+   * - "progressive" (Script B): 24-week (6-month) progressive dripfeed (default)
+   */
+  dripMode?: "all" | "progressive";
+
   /** Optional layout design concept ("dispatch" | "credential" | "journey" | "hyperlocal" | "onethumb"). Defaults to rotating based on salt. */
   designConcept?: "dispatch" | "credential" | "journey" | "hyperlocal" | "onethumb";
 
@@ -82,6 +89,7 @@ export function toRepoSecrets(config: SiteConfig, cloudflareAccountId: string, c
     NEXT_PUBLIC_NICHE_SINGULAR: config.nicheSingular,
     NEXT_PUBLIC_SCHEMA_TYPE: config.schemaType,
     NEXT_PUBLIC_LAUNCH_DATE: config.launchDate || new Date().toISOString().split("T")[0],
+    NEXT_PUBLIC_DRIP_MODE: config.dripMode || "progressive",
   };
   if (config.gaId) secrets.NEXT_PUBLIC_GA_ID = config.gaId;
   if (config.adsenseId) secrets.NEXT_PUBLIC_ADSENSE_ID = config.adsenseId;

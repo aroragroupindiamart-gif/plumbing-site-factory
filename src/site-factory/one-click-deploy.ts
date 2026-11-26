@@ -27,7 +27,7 @@ const GODADDY_API = "https://api.godaddy.com/v1";
 
 const GITHUB_OWNER = process.env.GITHUB_OWNER || "aroragroupindiamart-gif";
 const GITHUB_PAT = process.env.GITHUB_PAT || "";
-const TEMPLATE_REPO = process.env.TEMPLATE_REPO || `${GITHUB_OWNER}/plumbing-site-2`;
+const TEMPLATE_REPO = process.env.TEMPLATE_REPO || `${GITHUB_OWNER}/victor-moody-plumbing`;
 const CLOUDFLARE_ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || "";
 const CLOUDFLARE_API_TOKEN = process.env.CLOUDFLARE_API_TOKEN || "";
 const CLOUDFLARE_DNS_API_TOKEN = process.env.CLOUDFLARE_DNS_API_TOKEN || "";
@@ -129,6 +129,7 @@ export interface DeploySiteParams {
   phoneNumber: string;
   gscToken?: string;
   siteId?: string;
+  dripMode?: "all" | "progressive";
 }
 
 export async function deploySingleSite(params: DeploySiteParams) {
@@ -140,6 +141,7 @@ export async function deploySingleSite(params: DeploySiteParams) {
   const salt = siteContentSalt(siteId);
   const launchDate = new Date().toISOString().split("T")[0];
   const gscToken = params.gscToken?.trim() || "";
+  const dripMode = params.dripMode || "progressive";
 
   console.log(`\n========================================================`);
   console.log(`🚀 DEPLOYING NEW SITE: ${brandName} (${domain})`);
@@ -179,8 +181,10 @@ export async function deploySingleSite(params: DeploySiteParams) {
     NEXT_PUBLIC_PHONE_TEL: phoneTel,
     NEXT_PUBLIC_CONTENT_SALT: String(salt),
     NEXT_PUBLIC_LAUNCH_DATE: launchDate,
+    NEXT_PUBLIC_DRIP_MODE: dripMode,
   };
   if (gscToken) {
+    secrets.NEXT_PUBLIC_GSC_TOKEN = gscToken;
     secrets.NEXT_PUBLIC_GSC_VERIFICATION = gscToken;
   }
 
@@ -286,19 +290,28 @@ if (process.argv[1]?.includes("one-click-deploy")) {
   const brandName = getArg("--brand");
   const phoneNumber = getArg("--phone");
   const gscToken = getArg("--gsc");
+  const rawMode = (getArg("--mode") || getArg("--drip-mode") || "progressive").toLowerCase();
+  const dripMode: "all" | "progressive" =
+    rawMode === "script-a" || rawMode === "all" ? "all" : "progressive";
 
   if (!domain || !brandName || !phoneNumber) {
     console.log(`
 Usage:
-  npx tsx src/site-factory/one-click-deploy.ts --domain <domain> --brand "<brand>" --phone "<phone>" [--gsc "<token>"]
+  npx tsx src/site-factory/one-click-deploy.ts --domain <domain> --brand "<brand>" --phone "<phone>" [--mode script-a|script-b] [--gsc "<token>"]
+
+Modes:
+  --mode script-a   Day-1 Full Scale (~337k pages indexed immediately via sitemapindex)
+  --mode script-b   6-Month (24-week) Progressive Dripfeed (default)
 
 Example:
-  npx tsx src/site-factory/one-click-deploy.ts --domain sampleplumbing.com --brand "Sample Plumbing" --phone "(866) 555-0199" --gsc "token123"
+  npx tsx src/site-factory/one-click-deploy.ts --domain sampleplumbing.com --brand "Sample Plumbing" --phone "(866) 555-0199" --mode script-a --gsc "token123"
 `);
     process.exit(0);
   }
 
-  deploySingleSite({ domain, brandName, phoneNumber, gscToken }).catch((err) => {
+  console.log(`\n🚀 Launch Mode: ${dripMode === "all" ? "SCRIPT A (Day-1 Full ~337k Pages)" : "SCRIPT B (6-Month Progressive Dripfeed)"}`);
+
+  deploySingleSite({ domain, brandName, phoneNumber, gscToken, dripMode }).catch((err) => {
     console.error("Fatal deployment error:", err);
     process.exit(1);
   });
