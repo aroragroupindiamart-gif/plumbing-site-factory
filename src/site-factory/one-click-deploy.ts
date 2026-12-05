@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import sodium from "libsodium-wrappers";
+import { applyFullCloudflareOptimizations } from "./cloudflare-security-and-caching.js";
 
 // Load environment variables from .env
 function loadEnv() {
@@ -233,7 +234,7 @@ export async function deploySingleSite(params: DeploySiteParams) {
     console.warn(`  -> Note on GoDaddy update: ${err.message}`);
   }
 
-  // Step 6: Bind Custom Domain to Worker
+  // Step 6: Bind Custom Domain to Worker & Apply Day-1 Billing Protections
   console.log(`[6/6] Binding ${domain} to Cloudflare Worker "${siteId}"...`);
   try {
     await cfRequest(CLOUDFLARE_DNS_API_TOKEN, "PUT", `/accounts/${CLOUDFLARE_ACCOUNT_ID}/workers/domains`, {
@@ -245,6 +246,15 @@ export async function deploySingleSite(params: DeploySiteParams) {
     console.log(`  -> Successfully bound ${domain} to Worker "${siteId}"!`);
   } catch (err: any) {
     console.log(`  -> Custom domain bind status: ${err.message}`);
+  }
+
+  // Apply Day-1 Edge Cache, Bot Fight Mode & WAF rules + save CLOUDFLARE_ZONE_ID secret
+  await applyFullCloudflareOptimizations(CLOUDFLARE_DNS_API_TOKEN, zone.id, domain, CLOUDFLARE_API_TOKEN);
+  try {
+    await setRepoSecret(siteId, "CLOUDFLARE_ZONE_ID", zone.id, pubKey);
+    console.log(`  -> Saved CLOUDFLARE_ZONE_ID secret for automatic edge cache purge on redeploy.`);
+  } catch (err: any) {
+    console.warn(`  -> Note saving CLOUDFLARE_ZONE_ID secret: ${err.message}`);
   }
 
   // Update Registry

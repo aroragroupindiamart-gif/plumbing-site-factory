@@ -119,12 +119,35 @@ export async function deployWafGeoBlockRule(token: string, zoneId: string, domai
 }
 
 /**
- * Main helper: executes all 3 Cloudflare optimizations sequentially
+ * 4. Enables Cloudflare Bot Fight Mode & AI Bot Protection
  */
-export async function applyFullCloudflareOptimizations(token: string, zoneId: string, domain: string): Promise<void> {
-  console.log(`\n--- Applying Cloudflare Caching & WAF Protocols for "${domain}" ---`);
-  await enableSmartTieredCache(token, zoneId, domain);
-  await ensure30DayPageRule(token, zoneId, domain);
-  await deployWafGeoBlockRule(token, zoneId, domain);
+export async function enableBotFightMode(token: string, zoneId: string, domain: string): Promise<void> {
+  console.log(`[BotFight] Enabling Bot Fight Mode & AI Bot Block for "${domain}"...`);
+  try {
+    await cfRequest(token, "PUT", `/zones/${zoneId}/bot_management`, {
+      fight_mode: true,
+      enable_js: true,
+      ai_bots_protection: "block",
+    });
+    console.log(`[BotFight] ✅ Bot Fight Mode enabled for "${domain}".`);
+  } catch (err) {
+    console.warn(`[BotFight] ⚠️ Could not enable Bot Fight Mode for "${domain}": ${(err as Error).message}`);
+  }
+}
+
+/**
+ * Main helper: executes all Cloudflare optimizations sequentially
+ */
+export async function applyFullCloudflareOptimizations(
+  dnsToken: string,
+  zoneId: string,
+  domain: string,
+  wafToken?: string
+): Promise<void> {
+  console.log(`\n--- Applying Cloudflare Caching, Bot Fight Mode & WAF Protocols for "${domain}" ---`);
+  await enableSmartTieredCache(dnsToken, zoneId, domain);
+  await ensure30DayPageRule(dnsToken, zoneId, domain);
+  await enableBotFightMode(dnsToken, zoneId, domain);
+  await deployWafGeoBlockRule(wafToken || dnsToken, zoneId, domain);
   console.log(`--- Finished Cloudflare Protocols for "${domain}" ---\n`);
 }
