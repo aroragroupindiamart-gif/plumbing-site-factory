@@ -84,12 +84,17 @@ async function processSite(site, index, total) {
   }
   console.log(`     Verification configured in layout.tsx: ${hasVerification}`);
 
-  // 3. Sync full engine
+  // 3. Sync full engine (preserving existing per-site custom content-pack.json)
   console.log(`  -> [3/6] Syncing narrative engine, drip ramp & design system...`);
+  const customPackPath = path.join(repoDir, 'lib/data/content-pack.json');
+  const savedPack = fs.existsSync(customPackPath) ? fs.readFileSync(customPackPath, 'utf8') : null;
   copyDirRecursive(path.join(TEMPLATE_DIR, 'app'), path.join(repoDir, 'app'));
   copyDirRecursive(path.join(TEMPLATE_DIR, 'components'), path.join(repoDir, 'components'));
   copyDirRecursive(path.join(TEMPLATE_DIR, 'lib'), path.join(repoDir, 'lib'));
   copyDirRecursive(path.join(TEMPLATE_DIR, 'scripts'), path.join(repoDir, 'scripts'));
+  if (savedPack) {
+    fs.writeFileSync(customPackPath, savedPack, 'utf8');
+  }
   fs.copyFileSync(path.join(TEMPLATE_DIR, 'middleware.ts'), path.join(repoDir, 'middleware.ts'));
   fs.copyFileSync(path.join(TEMPLATE_DIR, 'next.config.js'), path.join(repoDir, 'next.config.js'));
 

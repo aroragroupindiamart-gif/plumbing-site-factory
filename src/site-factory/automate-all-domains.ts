@@ -4,10 +4,10 @@ import { resolve } from "node:path";
 const CF_API = "https://api.cloudflare.com/client/v4";
 const GODADDY_API = "https://api.godaddy.com/v1";
 
-const CLOUDFLARE_ACCOUNT_ID = "c1ebced89f0ab8555f5dc7c1766d8c55";
+const CLOUDFLARE_ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || "";
 const CLOUDFLARE_DNS_API_TOKEN = process.env.CLOUDFLARE_DNS_API_TOKEN || "";
-const GODADDY_KEY = "dKsxXn64KkkE_Gw3qLjskhF5qvW3E6yh258";
-const GODADDY_SECRET = "96zUFP6gvnbKb4YkrNdxvd";
+const GODADDY_KEY = process.env.GODADDY_API_KEY || "";
+const GODADDY_SECRET = process.env.GODADDY_API_SECRET || "";
 
 const REGISTRY_PATH = resolve("src/site-factory/sites-registry.json");
 

@@ -45,9 +45,22 @@ export async function ensure30DayPageRule(token: string, zoneId: string, domain:
   console.log(`[PageRule] Checking Page Rules for "${domain}"...`);
   try {
     const existingRules = await cfRequest<any[]>(token, "GET", `/zones/${zoneId}/pagerules`);
+    const hasSitemapBypass = existingRules.some((rule: any) =>
+      rule.targets?.some((t: any) => t.constraint?.value?.includes("/sitemap"))
+    );
     const cacheRule = existingRules.find((rule: any) =>
       rule.actions.some((act: any) => act.id === "cache_level" && act.value === "cache_everything")
     );
+
+    if (!hasSitemapBypass && existingRules.length < 3) {
+      await cfRequest(token, "POST", `/zones/${zoneId}/pagerules`, {
+        targets: [{ target: "url", constraint: { operator: "matches", value: `*${domain}/sitemap*` } }],
+        actions: [{ id: "cache_level", value: "bypass" }],
+        priority: 2,
+        status: "active",
+      });
+      console.log(`[PageRule] ✅ Created sitemap cache-bypass rule for "*${domain}/sitemap*".`);
+    }
 
     if (cacheRule) {
       console.log(`[PageRule] Updating existing 'Cache Everything' rule for "${domain}" to 30-day TTL...`);
@@ -57,6 +70,7 @@ export async function ensure30DayPageRule(token: string, zoneId: string, domain:
           { id: "cache_level", value: "cache_everything" },
           { id: "edge_cache_ttl", value: 2592000 }, // 30 days
         ],
+        priority: 1,
         status: "active",
       });
       console.log(`[PageRule] ✅ Updated existing Cache Everything rule for "${domain}".`);
@@ -67,14 +81,6 @@ export async function ensure30DayPageRule(token: string, zoneId: string, domain:
       console.warn(`[PageRule] ⚠️ "${domain}" already has ${existingRules.length} page rules (free plan limit).`);
       return;
     }
-
-    // Priority 1: Bypass cache on all sitemap XML routes so sitemaps never serve stale 30d cache
-    await cfRequest(token, "POST", `/zones/${zoneId}/pagerules`, {
-      targets: [{ target: "url", constraint: { operator: "matches", value: `*${domain}/sitemap*` } }],
-      actions: [{ id: "cache_level", value: "bypass" }],
-      priority: 2,
-      status: "active",
-    });
 
     console.log(`[PageRule] Creating 30-Day 'Cache Everything' rule for "*${domain}/*"...`);
     await cfRequest(token, "POST", `/zones/${zoneId}/pagerules`, {
