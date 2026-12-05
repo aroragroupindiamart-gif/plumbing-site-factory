@@ -19,17 +19,18 @@
  */
 import Anthropic from "@anthropic-ai/sdk";
 import { readFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 import { z } from "zod";
 import type { SiteConfig } from "./types.js";
 
 const ContentPackSchema = z.object({
-  intro: z.array(z.string()).min(4),
-  body1: z.array(z.string()).min(4),
-  body2: z.array(z.string()).min(4),
-  trustBulletSets: z.array(z.array(z.string()).min(5)).min(3),
-  faqCostAnswers: z.array(z.string()).min(2),
-  faqArrivalAnswers: z.array(z.string()).min(2),
-  faqBeforeArrivalAnswers: z.array(z.string()).min(2),
+  intro: z.array(z.string()).min(7),
+  body1: z.array(z.string()).min(7),
+  body2: z.array(z.string()).min(7),
+  trustBulletSets: z.array(z.array(z.string()).min(5)).min(5),
+  faqCostAnswers: z.array(z.string()).min(3),
+  faqArrivalAnswers: z.array(z.string()).min(3),
+  faqBeforeArrivalAnswers: z.array(z.string()).min(3),
 });
 
 export type ContentPack = z.infer<typeof ContentPackSchema>;
@@ -148,7 +149,7 @@ async function main() {
   process.stdout.write(JSON.stringify(pack, null, 2) + "\n");
 }
 
-const isMainModule = process.argv[1] && import.meta.url === `file://${process.argv[1]}`;
+const isMainModule = Boolean(process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href);
 if (isMainModule) {
   main().catch((err) => {
     console.error(err);

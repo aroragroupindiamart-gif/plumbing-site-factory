@@ -63,10 +63,18 @@ export async function ensure30DayPageRule(token: string, zoneId: string, domain:
       return;
     }
 
-    if (existingRules.length >= 3) {
-      console.warn(`[PageRule] ⚠️ "${domain}" already has 3 page rules (free plan limit).`);
+    if (existingRules.length >= 2) {
+      console.warn(`[PageRule] ⚠️ "${domain}" already has ${existingRules.length} page rules (free plan limit).`);
       return;
     }
+
+    // Priority 1: Bypass cache on all sitemap XML routes so sitemaps never serve stale 30d cache
+    await cfRequest(token, "POST", `/zones/${zoneId}/pagerules`, {
+      targets: [{ target: "url", constraint: { operator: "matches", value: `*${domain}/sitemap*` } }],
+      actions: [{ id: "cache_level", value: "bypass" }],
+      priority: 2,
+      status: "active",
+    });
 
     console.log(`[PageRule] Creating 30-Day 'Cache Everything' rule for "*${domain}/*"...`);
     await cfRequest(token, "POST", `/zones/${zoneId}/pagerules`, {
@@ -83,6 +91,7 @@ export async function ensure30DayPageRule(token: string, zoneId: string, domain:
         { id: "cache_level", value: "cache_everything" },
         { id: "edge_cache_ttl", value: 2592000 }, // 30 days
       ],
+      priority: 1,
       status: "active",
     });
     console.log(`[PageRule] ✅ 30-Day Cache Everything rule created for "${domain}".`);

@@ -131,6 +131,8 @@ export interface DeploySiteParams {
   gscToken?: string;
   siteId?: string;
   dripMode?: "all" | "progressive";
+  geoScope?: string;
+  licenseNo?: string;
 }
 
 export async function deploySingleSite(params: DeploySiteParams) {
@@ -143,6 +145,8 @@ export async function deploySingleSite(params: DeploySiteParams) {
   const launchDate = new Date().toISOString().split("T")[0];
   const gscToken = params.gscToken?.trim() || "";
   const dripMode = params.dripMode || "progressive";
+  const geoScope = params.geoScope?.trim().toUpperCase() || "";
+  const licenseNo = params.licenseNo?.trim() || "";
 
   console.log(`\n========================================================`);
   console.log(`🚀 DEPLOYING NEW SITE: ${brandName} (${domain})`);
@@ -156,8 +160,8 @@ export async function deploySingleSite(params: DeploySiteParams) {
     await githubRequest("POST", `/repos/${TEMPLATE_REPO}/generate`, {
       owner: GITHUB_OWNER,
       name: siteId,
-      description: `${brandName} - Programmatic Plumbing Directory`,
-      private: false,
+      description: `${brandName} - Local Service Directory`,
+      private: true,
     });
     repoCreated = true;
     console.log(`  -> Repo created. Waiting 8s for initialization...`);
@@ -184,6 +188,10 @@ export async function deploySingleSite(params: DeploySiteParams) {
     NEXT_PUBLIC_LAUNCH_DATE: launchDate,
     NEXT_PUBLIC_DRIP_MODE: dripMode,
   };
+  if (geoScope) secrets.NEXT_PUBLIC_GEO_SCOPE = geoScope;
+  if (licenseNo) secrets.NEXT_PUBLIC_LICENSE_NO = licenseNo;
+  if (process.env.NEXT_PUBLIC_GA_ID) secrets.NEXT_PUBLIC_GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+  if (process.env.NEXT_PUBLIC_ADSENSE_ID) secrets.NEXT_PUBLIC_ADSENSE_ID = process.env.NEXT_PUBLIC_ADSENSE_ID;
   if (gscToken) {
     secrets.NEXT_PUBLIC_GSC_TOKEN = gscToken;
     secrets.NEXT_PUBLIC_GSC_VERIFICATION = gscToken;
@@ -300,6 +308,8 @@ if (process.argv[1]?.includes("one-click-deploy")) {
   const brandName = getArg("--brand");
   const phoneNumber = getArg("--phone");
   const gscToken = getArg("--gsc");
+  const geoScope = getArg("--geo");
+  const licenseNo = getArg("--license");
   const rawMode = (getArg("--mode") || getArg("--drip-mode") || "progressive").toLowerCase();
   const dripMode: "all" | "progressive" =
     rawMode === "script-a" || rawMode === "all" ? "all" : "progressive";
@@ -321,7 +331,7 @@ Example:
 
   console.log(`\n🚀 Launch Mode: ${dripMode === "all" ? "SCRIPT A (Day-1 Full ~337k Pages)" : "SCRIPT B (6-Month Progressive Dripfeed)"}`);
 
-  deploySingleSite({ domain, brandName, phoneNumber, gscToken, dripMode }).catch((err) => {
+  deploySingleSite({ domain, brandName, phoneNumber, gscToken, dripMode, geoScope, licenseNo }).catch((err) => {
     console.error("Fatal deployment error:", err);
     process.exit(1);
   });

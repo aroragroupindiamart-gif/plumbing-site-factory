@@ -49,6 +49,12 @@ export interface SiteConfig {
    */
   dripMode?: "all" | "progressive";
 
+  /** Optional comma-separated state codes (e.g. "OH" or "TX") to scope geo-named domains */
+  geoScope?: string;
+
+  /** Optional verified contractor license number */
+  licenseNo?: string;
+
   /** Optional layout design concept ("dispatch" | "credential" | "journey" | "hyperlocal" | "onethumb"). Defaults to rotating based on salt. */
   designConcept?: "dispatch" | "credential" | "journey" | "hyperlocal" | "onethumb";
 
@@ -96,6 +102,8 @@ export function toRepoSecrets(config: SiteConfig, cloudflareAccountId: string, c
   if (config.gscToken) secrets.NEXT_PUBLIC_GSC_TOKEN = config.gscToken;
   if (config.dripCount !== undefined) secrets.NEXT_PUBLIC_DRIP_COUNT = String(config.dripCount);
   if (config.designConcept) secrets.NEXT_PUBLIC_DESIGN_CONCEPT = config.designConcept;
+  if (config.geoScope) secrets.NEXT_PUBLIC_GEO_SCOPE = config.geoScope;
+  if (config.licenseNo) secrets.NEXT_PUBLIC_LICENSE_NO = config.licenseNo;
 
   // Vertical-specific LeadSmart tracking DIDs (with fallback)
   if (config.phoneWaterPressure || process.env.NEXT_PUBLIC_PHONE_WATER_PRESSURE) {
