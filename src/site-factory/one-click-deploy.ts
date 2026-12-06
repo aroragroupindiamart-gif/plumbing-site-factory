@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import sodium from "libsodium-wrappers";
 import { applyFullCloudflareOptimizations } from "./cloudflare-security-and-caching.js";
+import { generateContentPack } from "./generate-content-pack.js";
 
 // Load environment variables from .env
 function loadEnv() {
@@ -201,6 +202,35 @@ export async function deploySingleSite(params: DeploySiteParams) {
     await setRepoSecret(siteId, key, val, pubKey);
   }
   console.log(`  -> Secrets configured successfully.`);
+
+  // Step 2.5: Generate per-site unique content pack when ANTHROPIC_API_KEY is available
+  if (process.env.ANTHROPIC_API_KEY) {
+    try {
+      console.log(`[2.5/6] Generating unique per-site content pack via Claude...`);
+      const pack = await generateContentPack({
+        siteId,
+        githubOwner: GITHUB_OWNER,
+        templateRepo: TEMPLATE_REPO,
+        brandName,
+        phoneNumber,
+        phoneTel,
+        domain,
+        niche: "Plumbing",
+        nichePlural: "Plumbers",
+        nicheSingular: "Plumber",
+        schemaType: "Plumber",
+      });
+      const existingFile = await githubRequest("GET", `/repos/${GITHUB_OWNER}/${siteId}/contents/lib/data/content-pack.json`);
+      await githubRequest("PUT", `/repos/${GITHUB_OWNER}/${siteId}/contents/lib/data/content-pack.json`, {
+        message: `chore(content): generate unique content pack for ${siteId}`,
+        content: Buffer.from(JSON.stringify(pack, null, 2) + "\n").toString("base64"),
+        sha: existingFile.sha,
+      });
+      console.log(`  -> Unique content pack committed to ${siteId}.`);
+    } catch (err: any) {
+      console.warn(`  -> Note: per-site content pack generation skipped (${err.message})`);
+    }
+  }
 
   // Step 3: Trigger GitHub Actions Deployment
   console.log(`[3/6] Triggering GitHub Actions deployment...`);

@@ -36,8 +36,9 @@ if (fs.existsSync(repoDir)) {
 
 // 1. Clone repository
 console.log(`[2/8] Cloning https://github.com/aroragroupindiamart-gif/${repoName}...`);
-const cloneUrl = `https://${GITHUB_PAT}@github.com/aroragroupindiamart-gif/${repoName}.git`;
-execSync(`git clone ${cloneUrl} "${repoDir}"`, { stdio: 'inherit' });
+const cloneUrl = `https://github.com/aroragroupindiamart-gif/${repoName}.git`;
+const authHeader = `Authorization: Basic ${Buffer.from(`x-access-token:${GITHUB_PAT}`).toString('base64')}`;
+execSync(`git -c http.extraHeader="${authHeader}" clone ${cloneUrl} "${repoDir}"`, { stdio: 'inherit' });
 
 // 2. Audit existing Google Webmaster verification
 console.log(`[3/8] Auditing existing Google Webmaster verification codes...`);

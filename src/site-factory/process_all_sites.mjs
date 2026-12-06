@@ -71,8 +71,9 @@ async function processSite(site, index, total) {
 
   // 1. Clone
   console.log(`  -> [1/6] Cloning repo...`);
-  const cloneUrl = `https://${GITHUB_PAT}@github.com/aroragroupindiamart-gif/${repoName}.git`;
-  execSync(`git clone --depth 1 ${cloneUrl} "${repoDir}"`, { stdio: 'pipe' });
+  const cloneUrl = `https://github.com/aroragroupindiamart-gif/${repoName}.git`;
+  const authHeader = `Authorization: Basic ${Buffer.from(`x-access-token:${GITHUB_PAT}`).toString('base64')}`;
+  execSync(`git -c http.extraHeader="${authHeader}" clone --depth 1 ${cloneUrl} "${repoDir}"`, { stdio: 'pipe' });
 
   // 2. Audit verification
   console.log(`  -> [2/6] Auditing verification tag...`);
