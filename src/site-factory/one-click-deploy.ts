@@ -175,6 +175,23 @@ export async function deploySingleSite(params: DeploySiteParams) {
     }
   }
 
+  // Step 1.5: Ensure wrangler.toml worker name matches siteId
+  try {
+    const wrFile = await githubRequest("GET", `/repos/${GITHUB_OWNER}/${siteId}/contents/wrangler.toml`);
+    const wrContent = Buffer.from(wrFile.content, "base64").toString("utf8");
+    const updatedWr = wrContent.replace(/^name\s*=\s*"[^"]+"/m, `name = "${siteId}"`);
+    if (updatedWr !== wrContent) {
+      await githubRequest("PUT", `/repos/${GITHUB_OWNER}/${siteId}/contents/wrangler.toml`, {
+        message: `chore(worker): set worker name to ${siteId}`,
+        content: Buffer.from(updatedWr).toString("base64"),
+        sha: wrFile.sha,
+      });
+      console.log(`  -> Updated wrangler.toml worker name to "${siteId}".`);
+    }
+  } catch (err: any) {
+    console.warn(`  -> Note updating wrangler.toml: ${err.message}`);
+  }
+
   // Step 2: Set Secrets
   console.log(`[2/6] Configuring repository secrets...`);
   const pubKey = await githubRequest("GET", `/repos/${GITHUB_OWNER}/${siteId}/actions/secrets/public-key`);
