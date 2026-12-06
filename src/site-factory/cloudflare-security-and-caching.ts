@@ -119,8 +119,8 @@ export async function deployWafGeoBlockRule(token: string, zoneId: string, domai
       rules: [
         {
           action: "block",
-          description: "Block Non-US and Non-IN Except Verified Bots",
-          expression: '(not ip.geoip.country in {"US" "IN"} and not cf.client.bot)',
+          description: "Block Non-US and Non-IN Except Verified Bots & Google",
+          expression: '(not ip.geoip.country in {"US" "IN"} and not cf.client.bot and not ip.src.asnum eq 15169 and not http.user_agent contains "Google-Site-Verification")',
           enabled: true,
         },
       ],
