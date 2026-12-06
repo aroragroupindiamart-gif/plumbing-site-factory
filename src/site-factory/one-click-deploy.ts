@@ -203,8 +203,8 @@ export async function deploySingleSite(params: DeploySiteParams) {
   }
   console.log(`  -> Secrets configured successfully.`);
 
-  // Step 2.5: Generate per-site unique content pack when ANTHROPIC_API_KEY is available
-  if (process.env.ANTHROPIC_API_KEY) {
+  // Step 2.5: Generate per-site unique content pack when Anthropic API key is available
+  if (process.env.ANTHROPIC_API_KEY || process.env.AI_INTEGRATIONS_ANTHROPIC_API_KEY) {
     try {
       console.log(`[2.5/6] Generating unique per-site content pack via Claude...`);
       const pack = await generateContentPack({

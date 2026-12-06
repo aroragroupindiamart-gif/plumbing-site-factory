@@ -96,9 +96,14 @@ function stripPlaceholderViolations(pack: ContentPack): void {
 }
 
 export async function generateContentPack(config: SiteConfig): Promise<ContentPack> {
+  const apiKey = process.env.ANTHROPIC_API_KEY || process.env.AI_INTEGRATIONS_ANTHROPIC_API_KEY;
+  if (!apiKey) {
+    throw new Error("Missing required environment variable: ANTHROPIC_API_KEY or AI_INTEGRATIONS_ANTHROPIC_API_KEY");
+  }
+  const baseURL = process.env.AI_INTEGRATIONS_ANTHROPIC_BASE_URL || undefined;
   const anthropic = new Anthropic({
-    apiKey: requireEnv("AI_INTEGRATIONS_ANTHROPIC_API_KEY"),
-    baseURL: requireEnv("AI_INTEGRATIONS_ANTHROPIC_BASE_URL"),
+    apiKey,
+    ...(baseURL ? { baseURL } : {}),
   });
 
   const message = await anthropic.messages.create({
