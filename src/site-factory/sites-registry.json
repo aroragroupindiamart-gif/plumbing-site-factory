@@ -1,18 +1,6 @@
 {
   "sites": [
     {
-      "siteId": "cambridge-plumbings",
-      "domain": "cambridgeplumbings.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/cambridge-plumbings",
-      "workerUrl": "https://cambridge-plumbings.aroragroup-indiamart.workers.dev",
-      "brandName": "Cambridge Plumbings",
-      "phoneNumber": "(866) 609-1787",
-      "phoneTel": "8666091787",
-      "launchDate": "2026-08-15",
-      "status": "active"
-    },
-    {
       "siteId": "plumbingcitruscounty",
       "domain": "plumbingcitruscounty.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -52,42 +40,6 @@
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ]
-    },
-    {
-      "siteId": "plumbing-repair-news",
-      "domain": "plumbingrepairnews.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/plumbing-repair-news",
-      "workerUrl": "https://plumbing-repair-news.aroragroup-indiamart.workers.dev",
-      "brandName": "Plumbing Repair News",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-26",
-      "status": "active",
-      "cloudflareZoneId": "2d8627189d48461368b5ee6db07b47e4",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "-6XB6r84O_-Hb0Ba3nkKYKAcaOGojyF31AjUIrcDDNc"
-    },
-    {
-      "siteId": "plumber-sugarland",
-      "domain": "plumbersugarland.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/plumber-sugarland",
-      "workerUrl": "https://plumber-sugarland.aroragroup-indiamart.workers.dev",
-      "brandName": "Plumber Sugarland",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-26",
-      "status": "active",
-      "cloudflareZoneId": "b33e236231f91b6d9428ac29902ad246",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "z1a7hauN5OsY_6hZzqrVvyoGO-WkhN7EZ9a-OIlO42s"
     },
     {
       "siteId": "milton-plumbing-llc",
@@ -144,42 +96,6 @@
       "gscToken": "jH4H6Z4FAJ608blpefJtgX0dDkZTYegTk1YFH4r8Ris"
     },
     {
-      "siteId": "charleston-plumbing-service",
-      "domain": "charlestonplumbingservice.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/charleston-plumbing-service",
-      "workerUrl": "https://charleston-plumbing-service.aroragroup-indiamart.workers.dev",
-      "brandName": "Charleston Plumbing Service",
-      "phoneNumber": "(866) 992-0904",
-      "phoneTel": "8669920904",
-      "launchDate": "2026-09-26",
-      "status": "active",
-      "cloudflareZoneId": "063275faf885002cd9b65a4849bfd18f",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "gjmS-PTGjhfTrSmyHOZHeWCyDJdiVUZpF3yUhHTOTK0"
-    },
-    {
-      "siteId": "la-plumbing-supplies",
-      "domain": "laplumbingsupplies.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/la-plumbing-supplies",
-      "workerUrl": "https://la-plumbing-supplies.aroragroup-indiamart.workers.dev",
-      "brandName": "LA Plumbing Supplies",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-26",
-      "status": "active",
-      "cloudflareZoneId": "326fa0133ed5835a79bace298ec8dd22",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "FFQT2C-sSUeK8G-IWIeyBgtjJt8so0mGLAkxxwDsEBM"
-    },
-    {
       "siteId": "dupage-plumbing",
       "domain": "dupageplumbing.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -216,24 +132,6 @@
       "gscToken": "J2eSiCRLnUAZ10kNOksWkBEVZnl_ukncJdqrAtaxdQM"
     },
     {
-      "siteId": "petro-plumbing-and-mechanical",
-      "domain": "petroplumbingandmechanical.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/petro-plumbing-and-mechanical",
-      "workerUrl": "https://petro-plumbing-and-mechanical.aroragroup-indiamart.workers.dev",
-      "brandName": "Petro Plumbing and Mechanical",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-27",
-      "status": "active",
-      "cloudflareZoneId": "573755c2dff034b48dd8147c33601047",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "W6C1gPWf35ZtMxzS6a8S27lSgVTwl9_1ClOlWGaaFrM"
-    },
-    {
       "siteId": "ace-plumbing-pros",
       "domain": "aceplumbingpros.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -252,24 +150,6 @@
       "gscToken": "HKeHRASyBQ4qqZ7_m8_L5J9BWO5RiGUotOcwjTzsxtY"
     },
     {
-      "siteId": "bigfoot-mountain-plumbing",
-      "domain": "bigfootmountainplumbing.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/bigfoot-mountain-plumbing",
-      "workerUrl": "https://bigfoot-mountain-plumbing.aroragroup-indiamart.workers.dev",
-      "brandName": "Bigfoot Mountain Plumbing",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-27",
-      "status": "active",
-      "cloudflareZoneId": "74032cfae23d01873c8ec13d553a7e81",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "GhsiAR3kpbg2DN6hPRHaO5WOs4R35Hs0jNUioA2WrYA"
-    },
-    {
       "siteId": "paul-richards-plumbing",
       "domain": "paulrichardsplumbing.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -286,24 +166,6 @@
         "savanna.ns.cloudflare.com"
       ],
       "gscToken": "-7cqNRi4DPqbu6enaGlWCmcP-NLeNRpkRDWBepiyYoI"
-    },
-    {
-      "siteId": "push-plumbing",
-      "domain": "pushplumbing.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/push-plumbing",
-      "workerUrl": "https://push-plumbing.aroragroup-indiamart.workers.dev",
-      "brandName": "Push Plumbing",
-      "phoneNumber": "(866) 992-0904",
-      "phoneTel": "8669920904",
-      "launchDate": "2026-09-27",
-      "status": "active",
-      "cloudflareZoneId": "affde27a465bfcaa61e6d271c4d9ea6f",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "PGPC2xh1FIHk5Tl1bVNS4R_MTcpIXbqkX8-nx3NRC5s"
     },
     {
       "siteId": "elite-vision-plumbing",
