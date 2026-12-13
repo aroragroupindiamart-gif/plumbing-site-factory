@@ -412,46 +412,6 @@
       "gscToken": "unq4iUPtoJ3rb1WNK7i47hR2p1OXKB2fbcAksE9eHwE"
     },
     {
-      "siteId": "silvaplumbinginc",
-      "domain": "silvaplumbinginc.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/silvaplumbinginc",
-      "workerUrl": "https://silvaplumbinginc.aroragroup-indiamart.workers.dev",
-      "brandName": "Silva Plumbing Inc",
-      "phoneNumber": "(844) 975-7740",
-      "phoneTel": "8449757740",
-      "launchDate": "2026-10-22",
-      "status": "active",
-      "designConcept": "dispatch",
-      "contentSalt": 200,
-      "cloudflareZoneId": "bf1823015cad91c8dc8cebbd045e661a",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "5oh2k8ClvqvIgzeUs6NTGQR9vgZiHQe4w_UsI9XsGHs"
-    },
-    {
-      "siteId": "plumbingstanford",
-      "domain": "plumbingstanford.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/plumbingstanford",
-      "workerUrl": "https://plumbingstanford.aroragroup-indiamart.workers.dev",
-      "brandName": "Plumbing Stanford",
-      "phoneNumber": "(844) 975-7740",
-      "phoneTel": "8449757740",
-      "launchDate": "2026-10-22",
-      "status": "active",
-      "designConcept": "credential",
-      "contentSalt": 217,
-      "cloudflareZoneId": "1f79eedae06bb8a448ab9f1aef334c41",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "2ZmOSKRUERY174oBjA6FQaTfjCzVU1U2bVYZjyyxw-A"
-    },
-    {
       "siteId": "drdrainplumbingoh",
       "domain": "drdrainplumbingoh.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -472,46 +432,6 @@
       "gscToken": "K_P8WA2bB0MQ0CyCYE7-hk8m_ag6vVn_BzksnnyJvAw"
     },
     {
-      "siteId": "hospitalityplumbers",
-      "domain": "hospitalityplumbers.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/hospitalityplumbers",
-      "workerUrl": "https://hospitalityplumbers.aroragroup-indiamart.workers.dev",
-      "brandName": "Hospitality Plumbers",
-      "phoneNumber": "(844) 975-7740",
-      "phoneTel": "8449757740",
-      "launchDate": "2026-10-22",
-      "status": "active",
-      "designConcept": "hyperlocal",
-      "contentSalt": 251,
-      "cloudflareZoneId": "96f06321388ff102eb95c67e6c1215a6",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "D87oX8Kq9_UuRevTDMPR4ehbNatEDu-Jh_dcLCsIW0Q"
-    },
-    {
-      "siteId": "calienteplumbinghvac",
-      "domain": "calienteplumbinghvac.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/calienteplumbinghvac",
-      "workerUrl": "https://calienteplumbinghvac.aroragroup-indiamart.workers.dev",
-      "brandName": "Caliente Plumbing HVAC",
-      "phoneNumber": "(844) 975-7740",
-      "phoneTel": "8449757740",
-      "launchDate": "2026-10-22",
-      "status": "active",
-      "designConcept": "onethumb",
-      "contentSalt": 268,
-      "cloudflareZoneId": "0152eefd51e0da0707ab13dd8db25e14",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "rviM88iWfd0oMgyeY2boyIEdsLgb-otBH8qX9cqpeps"
-    },
-    {
       "siteId": "allhoustonplumbingcompany",
       "domain": "allhoustonplumbingcompany.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -530,46 +450,6 @@
         "savanna.ns.cloudflare.com"
       ],
       "gscToken": "faOCKucJOdnWYwdu0YuENhHLSuSh_NnEMv8unqYBHlE"
-    },
-    {
-      "siteId": "plumbingstarkville",
-      "domain": "plumbingstarkville.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/plumbingstarkville",
-      "workerUrl": "https://plumbingstarkville.aroragroup-indiamart.workers.dev",
-      "brandName": "Plumbing Starkville",
-      "phoneNumber": "(844) 975-7740",
-      "phoneTel": "8449757740",
-      "launchDate": "2026-10-22",
-      "status": "active",
-      "designConcept": "credential",
-      "contentSalt": 302,
-      "cloudflareZoneId": "6acacc90db24ebbe5dce644ae09caa63",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "x4fKOVzusrPgFlhfVzKgt6M3X8Hc4P41wGkxNw2Y8pw"
-    },
-    {
-      "siteId": "plumbingtorrington",
-      "domain": "plumbingtorrington.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/plumbingtorrington",
-      "workerUrl": "https://plumbingtorrington.aroragroup-indiamart.workers.dev",
-      "brandName": "Plumbing Torrington",
-      "phoneNumber": "(844) 975-7740",
-      "phoneTel": "8449757740",
-      "launchDate": "2026-10-22",
-      "status": "active",
-      "designConcept": "journey",
-      "contentSalt": 319,
-      "cloudflareZoneId": "00ff2c18354fec85a736386be306f413",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "4O3zpJe2O-G39WzkmjwKXbA49n1kFBXzhvUAkcbAkLM"
     },
     {
       "siteId": "plumbingstmichael",
