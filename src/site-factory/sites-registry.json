@@ -54,23 +54,6 @@
       ]
     },
     {
-      "siteId": "ez-plumbing-supplies",
-      "domain": "ezplumbingsupplies.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/ez-plumbing-supplies",
-      "workerUrl": "https://ez-plumbing-supplies.aroragroup-indiamart.workers.dev",
-      "brandName": "EZ Plumbing Supplies",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-12",
-      "status": "active",
-      "cloudflareZoneId": "66753393fa0744a84c0137184ead9863",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ]
-    },
-    {
       "siteId": "red-white-blue-plumbing",
       "domain": "redwhiteblueplumbing.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -392,24 +375,6 @@
         "savanna.ns.cloudflare.com"
       ],
       "gscToken": "1KcF7TM2TEOd_aJ9nAs3QBXcCZSRJBbFJ-tbCyt7YJw"
-    },
-    {
-      "siteId": "naples-fl-plumber",
-      "domain": "naplesflplumber.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/naples-fl-plumber",
-      "workerUrl": "https://naples-fl-plumber.aroragroup-indiamart.workers.dev",
-      "brandName": "Naples FL Plumber",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-27",
-      "status": "active",
-      "cloudflareZoneId": "de36403dafae6a0d8628dde4daa28b0d",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "7-yaKMMDguw3Wki69W71MeRXXobLywNXfInPUuxREEg"
     },
     {
       "siteId": "jeff-schefers-plumbing",
