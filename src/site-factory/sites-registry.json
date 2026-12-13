@@ -71,23 +71,6 @@
       ]
     },
     {
-      "siteId": "casablanca-plumbing",
-      "domain": "casablancaplumbing.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/casablanca-plumbing",
-      "workerUrl": "https://casablanca-plumbing.aroragroup-indiamart.workers.dev",
-      "brandName": "Casablanca Plumbing",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-12",
-      "status": "active",
-      "cloudflareZoneId": "8eef6de235393e79b2650ef761dc96ed",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ]
-    },
-    {
       "siteId": "red-white-blue-plumbing",
       "domain": "redwhiteblueplumbing.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -99,23 +82,6 @@
       "launchDate": "2026-09-12",
       "status": "active",
       "cloudflareZoneId": "92c65143ee08aae14acc6935b9034023",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ]
-    },
-    {
-      "siteId": "plumbing-casa-blanca",
-      "domain": "plumbingcasablanca.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/plumbing-casa-blanca",
-      "workerUrl": "https://plumbing-casa-blanca.aroragroup-indiamart.workers.dev",
-      "brandName": "Plumbing Casa Blanca",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-12",
-      "status": "active",
-      "cloudflareZoneId": "918470d1621956094e3f1687ee573f80",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
