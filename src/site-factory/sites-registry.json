@@ -54,23 +54,6 @@
       ]
     },
     {
-      "siteId": "red-white-blue-plumbing",
-      "domain": "redwhiteblueplumbing.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/red-white-blue-plumbing",
-      "workerUrl": "https://red-white-blue-plumbing.aroragroup-indiamart.workers.dev",
-      "brandName": "Red White Blue Plumbing",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-12",
-      "status": "active",
-      "cloudflareZoneId": "92c65143ee08aae14acc6935b9034023",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ]
-    },
-    {
       "siteId": "plumbing-repair-news",
       "domain": "plumbingrepairnews.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -105,24 +88,6 @@
         "savanna.ns.cloudflare.com"
       ],
       "gscToken": "z1a7hauN5OsY_6hZzqrVvyoGO-WkhN7EZ9a-OIlO42s"
-    },
-    {
-      "siteId": "south-point-plumbing",
-      "domain": "southpointplumbing.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/south-point-plumbing",
-      "workerUrl": "https://south-point-plumbing.aroragroup-indiamart.workers.dev",
-      "brandName": "South Point Plumbing",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-26",
-      "status": "active",
-      "cloudflareZoneId": "19e5dbfa683a9a6d4be8ea604d34dc22",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "N39jakq-nB3R21YGo3BPdpS51V_Am9J_OOgYbZlD4BE"
     },
     {
       "siteId": "milton-plumbing-llc",
