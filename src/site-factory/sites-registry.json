@@ -390,23 +390,6 @@
       ]
     },
     {
-      "siteId": "cwsplumbing",
-      "domain": "cwsplumbing.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/cwsplumbing",
-      "workerUrl": "https://cwsplumbing.aroragroup-indiamart.workers.dev",
-      "brandName": "CWS Plumbing",
-      "phoneNumber": "(866) 992-0904",
-      "phoneTel": "8669920904",
-      "launchDate": "2026-12-06",
-      "status": "active",
-      "cloudflareZoneId": "4e0757d2b4f90cd291e2fc55b1e4d889",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ]
-    },
-    {
       "siteId": "stoddardplumbing",
       "domain": "stoddardplumbing.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -458,23 +441,6 @@
       ]
     },
     {
-      "siteId": "bestplumbingpros",
-      "domain": "bestplumbingpros.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/bestplumbingpros",
-      "workerUrl": "https://bestplumbingpros.aroragroup-indiamart.workers.dev",
-      "brandName": "Best Plumbing Pros",
-      "phoneNumber": "(866) 992-0904",
-      "phoneTel": "8669920904",
-      "launchDate": "2026-12-06",
-      "status": "active",
-      "cloudflareZoneId": "4911d86812a88c7e0ff65d98ca87e27e",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ]
-    },
-    {
       "siteId": "leedsplumbingandheating",
       "domain": "leedsplumbingandheating.com",
       "githubOwner": "aroragroupindiamart-gif",
@@ -503,23 +469,6 @@
       "launchDate": "2026-12-06",
       "status": "active",
       "cloudflareZoneId": "d6b844edd738e91302ec0af504987881",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ]
-    },
-    {
-      "siteId": "plumbersnearrockypoint",
-      "domain": "plumbersnearrockypoint.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/plumbersnearrockypoint",
-      "workerUrl": "https://plumbersnearrockypoint.aroragroup-indiamart.workers.dev",
-      "brandName": "Plumbers Near Rocky Point",
-      "phoneNumber": "(866) 992-0904",
-      "phoneTel": "8669920904",
-      "launchDate": "2026-12-06",
-      "status": "active",
-      "cloudflareZoneId": "90474b285ffc894a6cc6df81af1780ad",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
