@@ -34,12 +34,13 @@
       "phoneNumber": "(855) 391-3175",
       "phoneTel": "8553913175",
       "launchDate": "2026-09-12",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "18700ba6f5cb3c84fff4ad0f4e6bf629",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
-      ]
+      ],
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "milton-plumbing-llc",
@@ -51,31 +52,14 @@
       "phoneNumber": "(855) 391-3175",
       "phoneTel": "8553913175",
       "launchDate": "2026-09-26",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "c842f4f5971956760faeb5fd9b1dc38c",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "zbuBpStzDw1s9YZZFpV5hbxQtMcvrLIfWKRf6smexiM"
-    },
-    {
-      "siteId": "am-plumbing-repair",
-      "domain": "amplumbingrepair.com",
-      "githubOwner": "aroragroupindiamart-gif",
-      "repoUrl": "https://github.com/aroragroupindiamart-gif/am-plumbing-repair",
-      "workerUrl": "https://am-plumbing-repair.aroragroup-indiamart.workers.dev",
-      "brandName": "AM Plumbing Repair",
-      "phoneNumber": "(855) 391-3175",
-      "phoneTel": "8553913175",
-      "launchDate": "2026-09-26",
-      "status": "active",
-      "cloudflareZoneId": "96d2b51c48ed640cf7a65e571466dda7",
-      "nameservers": [
-        "otto.ns.cloudflare.com",
-        "savanna.ns.cloudflare.com"
-      ],
-      "gscToken": "HkAPHXcLxjRs5O2VKPHGPYFXiZXZz2KrlITLIPzJgic"
+      "gscToken": "zbuBpStzDw1s9YZZFpV5hbxQtMcvrLIfWKRf6smexiM",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "plumbing-paramedic-sc",
@@ -87,13 +71,14 @@
       "phoneNumber": "(855) 391-3175",
       "phoneTel": "8553913175",
       "launchDate": "2026-09-26",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "8c7fe83d89fde8212fed35f374b758a6",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "jH4H6Z4FAJ608blpefJtgX0dDkZTYegTk1YFH4r8Ris"
+      "gscToken": "jH4H6Z4FAJ608blpefJtgX0dDkZTYegTk1YFH4r8Ris",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "dupage-plumbing",
@@ -105,13 +90,14 @@
       "phoneNumber": "(866) 992-0904",
       "phoneTel": "8669920904",
       "launchDate": "2026-09-26",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "1dbbde9c63c6fe93aabcd60871ca6a92",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "qDYcIucctqqkgJj9aV2xGj5Qwr8ShVRCGgt5aUEHA7c"
+      "gscToken": "qDYcIucctqqkgJj9aV2xGj5Qwr8ShVRCGgt5aUEHA7c",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "aep-plumbing",
@@ -141,13 +127,14 @@
       "phoneNumber": "(866) 992-0904",
       "phoneTel": "8669920904",
       "launchDate": "2026-09-27",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "ea513fd781090603a70995b838dad583",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "HKeHRASyBQ4qqZ7_m8_L5J9BWO5RiGUotOcwjTzsxtY"
+      "gscToken": "HKeHRASyBQ4qqZ7_m8_L5J9BWO5RiGUotOcwjTzsxtY",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "paul-richards-plumbing",
@@ -159,13 +146,14 @@
       "phoneNumber": "(855) 391-3175",
       "phoneTel": "8553913175",
       "launchDate": "2026-09-27",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "ee86a0c2df2bc95d2b2ea84a49f22285",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "-7cqNRi4DPqbu6enaGlWCmcP-NLeNRpkRDWBepiyYoI"
+      "gscToken": "-7cqNRi4DPqbu6enaGlWCmcP-NLeNRpkRDWBepiyYoI",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "elite-vision-plumbing",
@@ -177,13 +165,14 @@
       "phoneNumber": "(855) 391-3175",
       "phoneTel": "8553913175",
       "launchDate": "2026-09-27",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "bb04fc0dd7e35e8fdf9aa67cadedc169",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "QlN3RkXMHUvioaxpzK1qIi8a11JosWlE5xJxipiMooM"
+      "gscToken": "QlN3RkXMHUvioaxpzK1qIi8a11JosWlE5xJxipiMooM",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "heather-plumbing",
@@ -195,13 +184,14 @@
       "phoneNumber": "(855) 391-3175",
       "phoneTel": "8553913175",
       "launchDate": "2026-09-27",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "505701f5c4d2a12bc9595aff505ab9c9",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "1KcF7TM2TEOd_aJ9nAs3QBXcCZSRJBbFJ-tbCyt7YJw"
+      "gscToken": "1KcF7TM2TEOd_aJ9nAs3QBXcCZSRJBbFJ-tbCyt7YJw",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "jeff-schefers-plumbing",
@@ -213,13 +203,14 @@
       "phoneNumber": "(866) 992-0904",
       "phoneTel": "8669920904",
       "launchDate": "2026-09-27",
-      "status": "active",
+      "status": "inactive",
       "cloudflareZoneId": "3678c3ea2aaae4c8faa17dc2fcbd6c3b",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "syisT-3LM-CfLDXr8zrMgE9nmc40yWtNiArZkoAGwG0"
+      "gscToken": "syisT-3LM-CfLDXr8zrMgE9nmc40yWtNiArZkoAGwG0",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "tice-plumbing",
@@ -250,14 +241,15 @@
       "phoneNumber": "(855) 391-3175",
       "phoneTel": "8553913175",
       "launchDate": "2026-10-21",
-      "status": "active",
+      "status": "inactive",
       "designConcept": "dispatch",
       "cloudflareZoneId": "1c38167701278cb96913414d617b4782",
       "nameservers": [
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "fq274AiFBCRRzmM7IdHc8o-SdUOdk98bxLZWXGg4kdI"
+      "gscToken": "fq274AiFBCRRzmM7IdHc8o-SdUOdk98bxLZWXGg4kdI",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "plumbing-xpert",
@@ -327,7 +319,7 @@
       "phoneNumber": "(844) 975-7740",
       "phoneTel": "8449757740",
       "launchDate": "2026-10-22",
-      "status": "active",
+      "status": "inactive",
       "designConcept": "dispatch",
       "contentSalt": 285,
       "cloudflareZoneId": "e3a9bb78ceff0abc24ce2cc166710838",
@@ -335,7 +327,8 @@
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "faOCKucJOdnWYwdu0YuENhHLSuSh_NnEMv8unqYBHlE"
+      "gscToken": "faOCKucJOdnWYwdu0YuENhHLSuSh_NnEMv8unqYBHlE",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "plumbingstmichael",
@@ -347,7 +340,7 @@
       "phoneNumber": "(844) 975-7740",
       "phoneTel": "8449757740",
       "launchDate": "2026-10-22",
-      "status": "active",
+      "status": "inactive",
       "designConcept": "hyperlocal",
       "contentSalt": 336,
       "cloudflareZoneId": "ec40194f4dcbe42e41c78b00ff0e9347",
@@ -355,7 +348,8 @@
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "EB5gWWUh3Fqde3mGTFdKI2h0Xi6xamr7wShVqeHPSXM"
+      "gscToken": "EB5gWWUh3Fqde3mGTFdKI2h0Xi6xamr7wShVqeHPSXM",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "westbranchplumbing",
@@ -367,7 +361,7 @@
       "phoneNumber": "(844) 975-7740",
       "phoneTel": "8449757740",
       "launchDate": "2026-10-22",
-      "status": "active",
+      "status": "inactive",
       "designConcept": "onethumb",
       "contentSalt": 353,
       "cloudflareZoneId": "1cd36c4b3f48418591f87b64e013fb82",
@@ -375,7 +369,8 @@
         "otto.ns.cloudflare.com",
         "savanna.ns.cloudflare.com"
       ],
-      "gscToken": "qcJWTPRJZVmD8qu-oMyxeslX1HZaBq11h7Rr39pANzg"
+      "gscToken": "qcJWTPRJZVmD8qu-oMyxeslX1HZaBq11h7Rr39pANzg",
+      "killedAt": "2026-12-21"
     },
     {
       "siteId": "cottonplumbingco",
